@@ -35,4 +35,12 @@ _tmr.push({id: "3830237", type: "pageView", start: (new Date()).getTime()});
     if (/(vk\.com\/im|vk\.me\/)/.test(h)) g = 'click_vk_msg';
     else if (/\/\/(m\.)?vk\.com\//.test(h)) g = 'click_vk_group';
     else if (/\/\/(www\.)?max\.ru\//.test(h)) g = 'click_max';
-    else if (/\/\/t\.me\//.test(h)) g = 'click_[+277 bytes at .content[1].resource.text]
+    else if (/\/\/t\.me\//.test(h)) g = 'click_telegram';
+    else if (/\/\/dzen\.ru\//.test(h)) g = 'click_dzen';
+    if (!g) return;
+    var t = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 80);
+    try { ym(115208981, 'reachGoal', g, {button: t}); } catch (err) {}
+  }, true);
+})();
+</script>
+</body></html>
